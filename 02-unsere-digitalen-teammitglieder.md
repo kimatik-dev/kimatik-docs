@@ -7,7 +7,7 @@ description: Die digitalen Mitarbeitenden von kimatik, ihre Aufgaben und wie sie
 
 Jedes digitale Teammitglied hat eine klare Rolle, Fähigkeiten, Beispielaufgaben mit Credit-Richtwerten und — wo verfügbar — eigene Apps. Die Auswahl erfolgt über den Marktplatz auf `kimatik.com/digitale-mitarbeitende` bzw. über den Team-Builder auf `kimatik.com/einschulen`.
 
-**Stand 30. September 2026: 25 Teammitglieder** — **6 „Sofort verfügbar“**, **19 „Auf Anfrage“**.
+**Stand 16. Oktober 2026: 26 Teammitglieder in der App** — **7 „Sofort verfügbar“**, **19 „Auf Anfrage“**. Auf dem Website-Marktplatz sind weiterhin 25 gelistet; Sam Support hat dort noch keine eigene Seite.
 
 **Verfügbarkeits-Status:**
 
@@ -37,6 +37,15 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 - **Zugriffswege:** Chat.
 - **Credits:** ca. 1 Credit pro allgemeiner Anfrage (Richtwert Rechner: je nach Komplexität); Expertin ca. 3× so viel.
 - **ID:** `94eddb80-af59-4121-bc73-9d32c0fa42f0`
+
+#### Sam Support — Platform-Support-Spezialistin
+
+„Ich beantworte Fragen zur Nutzung der kimatik-Plattform — klar, präzise und ausschließlich auf Basis der aktuellen Dokumentation.“
+
+- **Aufgaben:** Einschulung, Abo, Credits, Apps und Teammitglieder erklären. Keine Fachaufgaben der Spezialistinnen (Content, Buchhaltung, Bilder, Bescheide).
+- **App:** keine eigene App.
+- **Zugriffswege:** Chat.
+- **ID:** `44a61ae3-b553-474c-9a1d-190283e3d40f`
 
 #### Ivana Invoice — Buchhaltungs-Assistentin
 
@@ -145,6 +154,8 @@ Fähigkeiten:
 - Entwürfe und Antworten verfassen.
 - Newsletter zusammenfassen.
 - Kalender verwalten: freie Slots finden, Termine anlegen, ändern, löschen — immer mit Bestätigung.
+- Mehrere Mails in einem Durchgang beantworten.
+- In den gewählten ClickUp-Listen Leads, Deals und Talks suchen und anlegen.
 - Support-Antworten aus dem Wissen.
 
 In der App ist die technische Grundlage bereits vorhanden: Unter **Einstellungen → Verbindungen** lassen sich **Outlook** („Mails lesen, Entwürfe senden und den Kalender für Emil“) und **ClickUp** („Aufgaben suchen und nach deiner Bestätigung anlegen“) verbinden.

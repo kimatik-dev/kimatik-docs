@@ -10,7 +10,7 @@ description: App-Pfade, Direktlinks und die IDs der Teammitglieder.
 | Pfad | Inhalt |
 | --- | --- |
 | `/` | Landingpage |
-| `/digitale-mitarbeitende` | Marktplatz (alle 25 Teammitglieder, Filter nach Bereich) |
+| `/digitale-mitarbeitende` | Marktplatz (auf der Website gelistete Teammitglieder, Filter nach Bereich) |
 | `/digitale-mitarbeitende/sven`, `/digitale-mitarbeitende/ivana` | Eigene Landingpages |
 | `/einschulen` | Team-Builder („Stelle dein Team in wenigen Minuten zusammen“) |
 | `/loesungen/<art>/<slug>` | Lösungen: Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros |
@@ -64,6 +64,7 @@ Registrierungslink: `app.kimatik.com/registrieren?dma=<ID>`. Er funktioniert nur
 | Teammitglied | Status | ID | Herkunft |
 | --- | --- | --- | --- |
 | Alina Allrounder | Sofort verfügbar | `94eddb80-af59-4121-bc73-9d32c0fa42f0` | Plattform |
+| Sam Support | Sofort verfügbar | `44a61ae3-b553-474c-9a1d-190283e3d40f` | Plattform |
 | Ivana Invoice | Sofort verfügbar | `605c6703-5acd-460c-8606-555ee3de8969` | Plattform |
 | Penelope Photo | Sofort verfügbar | `d1d24a39-11bb-4c22-a7b3-3d538a40c1f5` | Plattform |
 | Sven Social Media | Sofort verfügbar | `62f806e3-c4d0-4db5-b613-2fee7756571d` | Plattform |

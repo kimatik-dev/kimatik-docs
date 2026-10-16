@@ -13,6 +13,7 @@ description: Versionen dieser Dokumentation und was sich geändert hat.
 | 1.3 | Juli 2026 | LLM-Router ergänzt; Experte-Modus bei Oliver ergänzt |
 | 1.4 | Juli 2026 | Kapitel 1 an die Website angeglichen; „Head-Hunter“ entfernt; direkter Offboarding-Übergang; plattformtechnische Begriffe entfernt |
 | 1.5 | Juli 2026 | Redundanzen entfernt; Marketing-Kapitel in Kapitel 1 integriert; Kapitel umnummeriert |
+| **2.1** | **16. Oktober 2026** | Sam Support ist in der App sofort verfügbar. Emil kann mehrere Mails beantworten und in ClickUp nach Leads, Deals und Talks suchen. Eine fehlgeschlagene Chat-Antwort lässt sich erneut senden. |
 | **2.0** | **30. September 2026** | **Vollständiger Abgleich mit App-Code, Website-Code und kimatik.com:** |
 | | | • **Rebranding** thynkAI → **kimatik**: Domains `kimatik.com` / `app.kimatik.com`, E-Mail-Adressen `@kimatik.com` (alte Adressen weiter gültig); Betreiber dryven GmbH ergänzt |
 | | | • **Oliver → Alina Allrounder** (Allgemeine Assistentin): automatisch in jedem Konto; Modus heißt jetzt **Expertin** (~3× Credits); eigene Assistenten über Profile |

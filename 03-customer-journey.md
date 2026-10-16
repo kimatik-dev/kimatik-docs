@@ -11,7 +11,7 @@ Die Reise vom ersten Websitebesuch bis zur produktiven Nutzung in sechs Schritte
 
 Auf `kimatik.com` lernen Besucher:innen das Personalverleih-Konzept kennen. Wichtige Seiten:
 
-- `/digitale-mitarbeitende` — Marktplatz aller 25 Teammitglieder mit Filter nach Bereich (Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros) und Status („Sofort verfügbar“ / „Auf Anfrage“).
+- `/digitale-mitarbeitende` — Marktplatz der auf der Website gelisteten Teammitglieder mit Filter nach Bereich (Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros) und Status („Sofort verfügbar“ / „Auf Anfrage“). Sam Support ist in der App verfügbar, auf dieser Seite noch nicht gelistet.
 - `/digitale-mitarbeitende/sven` und `/digitale-mitarbeitende/ivana` — eigene Landingpages; andere Teammitglieder werden im Marktplatz-Profil gezeigt.
 - `/preise` (Abo, Credit-Rechner nach Tätigkeiten, „Was ist ein Credit?“), `/funktionen`, `/zusammenarbeit`, `/vergleich`, `/glossar`, `/faq`, `/sicherheit-datenschutz`, `/loesungen/…`.
 - Demo-Termin mit Anna Kofler über Microsoft Bookings (Link auf der Website).

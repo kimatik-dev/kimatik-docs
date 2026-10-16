@@ -54,6 +54,7 @@ description: Chat, Apps, Tabellen, Galerie und die KI-Kennzeichnung in der App.
 - **Arbeitsstatus:** Statuszeilen in Ich-Form, z. B. „Ich schau kurz online nach…“.
 - **Nachvollziehbarkeit:** Unter **So bin ich vorgegangen** stehen die einzelnen Schritte mit Quellen. Gescheiterte Schritte erscheinen als „Ich passe den Ansatz an…“.
 - **Stoppen:** Eine laufende Antwort lässt sich abbrechen.
+- **Erneut senden:** Schlägt eine Antwort fehl, erscheint der Button **Erneut senden**.
 - **Eingabe-Sperre:** Während Hintergrundaufgaben laufen, ist das Eingabefeld gesperrt.
 - **Status-Pill im Kopf:** **{n} Credits übrig**, sobald die inkludierten Credits fast aufgebraucht sind.
 - **Kopieren:** Antworten werden formatiert kopiert, passend zum Einfügen in Outlook oder Teams („In Zwischenablage kopiert“).
