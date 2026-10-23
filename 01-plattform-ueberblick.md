@@ -40,7 +40,7 @@ Mission: EPUs und KMUs die Nutzung moderner KI so einfach wie möglich machen �
 - **Profile:** Beliebig viele Profile pro Teammitglied — z. B. für Projekte, Marken oder Teams — jeweils mit eigenen Vorgaben.
 - **Human-in-the-Loop:** Die Teammitglieder bereiten vor, du prüfst und gibst frei (z. B. Belegprüfung bei Ivana, Status im Redaktionsplan).
 - **DSGVO-konform:** Hosting und Verarbeitung in der EU, Auftragsverarbeitungsvertrag (AVV), keine Nutzung deiner Daten für KI-Training.
-- **Faires Modell:** Ein Abo, alle digitalen Mitarbeitenden, Credits inklusive, monatlich kündbar; laut Website 30 Tage Geld-zurück-Garantie.
+- **Faires Modell:** Ein Abo, alle digitalen Mitarbeitenden, Nutzungskontingent inklusive, monatlich kündbar; laut Website 30 Tage Geld-zurück-Garantie.
 
 ### 1.5 Zielgruppe
 
@@ -67,7 +67,7 @@ Vergleich laut Website (`/vergleich`):
 | Assistenten | Fertige Mitarbeitende + eigene Assistenten mit Alina | Selbst formulieren |
 | Zusammenarbeit | Gemeinsame Werkzeuge & Übergaben zwischen Mitarbeitenden | Geteilter Workspace nur im Business-Tarif |
 | Datenschutz | DSGVO-konform, EU-Hosting | Selbst zu prüfen |
-| Preis | Ein Abo, Credits inklusive | Seat-basiert |
+| Preis | Ein Abo, Nutzungskontingent inklusive | Seat-basiert |
 
 Leitsatz: **„Wir verkaufen nicht Technologie. Wir verleihen digitale Mitarbeitende.“**
 

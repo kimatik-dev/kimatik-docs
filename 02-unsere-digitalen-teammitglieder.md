@@ -5,7 +5,7 @@ description: Die digitalen Mitarbeitenden von kimatik, ihre Aufgaben und wie sie
 
 ## 2. Unsere digitalen Teammitglieder
 
-Jedes digitale Teammitglied hat eine klare Rolle, Fähigkeiten, Beispielaufgaben mit Credit-Richtwerten und — wo verfügbar — eigene Apps. Die Auswahl erfolgt über den Marktplatz auf `kimatik.com/digitale-mitarbeitende` bzw. über den Team-Builder auf `kimatik.com/einschulen`.
+Jedes digitale Teammitglied hat eine klare Rolle, Fähigkeiten, Beispielaufgaben und — wo verfügbar — eigene Apps. Die Auswahl erfolgt über den Marktplatz auf `kimatik.com/digitale-mitarbeitende` bzw. über den Team-Builder auf `kimatik.com/einschulen`.
 
 **Stand 16. Oktober 2026: 26 Teammitglieder in der App** — **7 „Sofort verfügbar“**, **19 „Auf Anfrage“**. Auf dem Website-Marktplatz sind weiterhin 25 gelistet; Sam Support hat dort noch keine eigene Seite.
 
@@ -16,7 +16,7 @@ Jedes digitale Teammitglied hat eine klare Rolle, Fähigkeiten, Beispielaufgaben
 | **Sofort verfügbar** | **Im Abo enthalten**, Button **Jetzt einschulen** | Sofort ins Team holbar, im Abo enthalten |
 | **Auf Anfrage** | Badge **Bald verfügbar**, Button **Anfragen** → danach **Angefragt** | Noch nicht selbst einschulbar; Anfrage geht an das kimatik-Team („Anfrage gesendet. Wir melden uns.“). Auf der Website führt der Button zu `kimatik.com/kontakt?dma=<slug>`. |
 
-Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt von Umfang und Komplexität ab.
+Der Verbrauch läuft über das monatliche Nutzungskontingent und hängt von Umfang und Komplexität ab (Kapitel 5).
 
 ---
 
@@ -30,19 +30,18 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 
 - **Aufgaben:** Recherche, Brainstorming und Erklärungen; Texte, Zusammenfassungen und E-Mails formulieren; PDFs analysieren; Word-Dokumente erstellen; Referenzbilder im Web suchen („wie sieht X aus?“); Fragen zur kimatik-Plattform beantworten; alles, wofür keine Spezialistin im Team zuständig ist.
 - **Automatisch im Team:** Alina wird jedem Konto automatisch zugewiesen und ist ohne separate Einschulung sofort nutzbar (eine kurze Einführung ist möglich). Sie ist der Standard-Chatpartner auf der Startseite.
-- **Modus „Expertin“:** Umschalter nur bei Alina. Banner: „Expertin: Höchste logische Präzision und tiefere Analysen für komplexe Aufgaben (~3x Credits)“. Standard-Modus = schnell und effizient für den Alltag.
+- **Modus „Expertin“:** Umschalter nur bei Alina. Banner: „Expertin: Höchste logische Präzision und tiefere Analysen für komplexe Aufgaben (höherer Verbrauch)“. Standard-Modus = schnell und effizient für den Alltag.
 - **Eigene Assistenten mit Alina:** Über **Profile** legst du beliebig viele Varianten an (z. B. „Pressesprecherin“, „Vertragsprüfung“). Im Profilfeld für Vorgaben hinterlegst du Infos, Kommunikationsvorlieben oder feste Regeln, die Alina in jeder Antwort berücksichtigt. Leer gelassen, arbeitet Alina als reine Generalistin.
 - **Weitergabe an Kolleg:innen:** Passt eine Anfrage besser zu einer Spezialistin (z. B. Bildwunsch → Penelope), schlägt Alina die Weitergabe vor.
 - **App:** keine eigene App.
 - **Zugriffswege:** Chat.
-- **Credits:** ca. 1 Credit pro allgemeiner Anfrage (Richtwert Rechner: je nach Komplexität); Expertin ca. 3× so viel.
 - **ID:** `94eddb80-af59-4121-bc73-9d32c0fa42f0`
 
 #### Sam Support — Platform-Support-Spezialistin
 
 „Ich beantworte Fragen zur Nutzung der kimatik-Plattform — klar, präzise und ausschließlich auf Basis der aktuellen Dokumentation.“
 
-- **Aufgaben:** Einschulung, Abo, Credits, Apps und Teammitglieder erklären. Keine Fachaufgaben der Spezialistinnen (Content, Buchhaltung, Bilder, Bescheide).
+- **Aufgaben:** Einschulung, Abo, Nutzungskontingent, Apps und Teammitglieder erklären. Keine Fachaufgaben der Spezialistinnen (Content, Buchhaltung, Bilder, Bescheide).
 - **App:** keine eigene App.
 - **Zugriffswege:** Chat.
 - **ID:** `44a61ae3-b553-474c-9a1d-190283e3d40f`
@@ -55,7 +54,6 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 - **App:** **Buchhaltung** mit den Tabs **Rechnungen**, **Buchungen**, **E/A-Rechnung**, **UVA** (Details Kapitel 7.3).
 - **E-Mail:** `ivana@kimatik.com` — nur Absender auf der Liste **Autorisierte Absender** werden verarbeitet; die eigene Konto-E-Mail ist automatisch freigegeben.
 - **Zugriffswege:** Chat, Upload in der App, E-Mail-Weiterleitung.
-- **Credits:** ca. 2 Credits pro verbuchter Rechnung (Website: „90 Credits ≈ 45 Beleg-Verarbeitungen“).
 - **ID:** `605c6703-5acd-460c-8606-555ee3de8969`
 
 #### Penelope Photo — Bildproduzentin
@@ -75,7 +73,6 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 - **Profil-Vorgaben:** Bildstil, Kleidungsstil und Farbschema sind für Portraits verbindlich (der Profilname selbst ist nur ein Label). Zusätzlich lässt sich eine **Referenzbild-Collage** (bis zu 4 Bilder) hinterlegen.
 - **App:** Erzeugte Bilder landen automatisch in der **Galerie** (Mediengalerie).
 - **Zugriffswege:** Chat, Galerie.
-- **Credits:** ca. 16 Credits pro Bild (Social-Media-Bild, Produktbild, Stimmungsbild).
 - **ID:** `d1d24a39-11bb-4c22-a7b3-3d538a40c1f5`
 
 #### Sven Social Media — Social-Media-Manager
@@ -93,7 +90,6 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 - **Abgrenzung:** keine Bildproduktion (→ Penelope), keine langen Fachartikel/Blogposts (→ Theo).
 - **App:** **Redaktionsplan**.
 - **Zugriffswege:** Chat, Redaktionsplan.
-- **Credits:** ca. 10 Credits pro Post; Wochenplan ca. 12 Credits; Post optimieren ca. 4 Credits.
 - **ID:** `62f806e3-c4d0-4db5-b613-2fee7756571d`
 
 #### Stefan Sicherheitsdatenblatt — Sicherheitsdatenblatt-Spezialist
@@ -119,7 +115,6 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 - **App:** **Sicherheitsdatenblätter** (durchsuchbares SDB-Archiv).
 - **E-Mail:** Weiterleitung möglich, nur von **autorisierten Absendern**; die Adresse zeigt die App an.
 - **Zugriffswege:** Chat, Upload in der App, E-Mail.
-- **Credits:** ca. 50 Credits pro Sicherheitsdatenblatt.
 - **ID:** `e6cb7d95-d1db-4313-9df6-19ae5fae0184`
 
 #### Bernhard Bescheide — Bescheid-Auswerter
@@ -132,14 +127,13 @@ Credit-Richtwerte stammen von der Website; der tatsächliche Verbrauch hängt vo
 - **E-Mail:** `bernhard@kimatik.com` — nur autorisierte Absender.
 - **Uploadgrenze:** bis 40 MB pro Datei (höher als bei den anderen Extraktions-Apps).
 - **Zugriffswege:** Chat, Upload in der App, E-Mail-Weiterleitung.
-- **Credits:** ca. 50 Credits pro Bescheid.
 - **ID:** `60f07462-a8f5-41fa-888f-acad3ae96a88`
 
 ---
 
 ### 2.2 Auf Anfrage
 
-Diese Teammitglieder sind im Marktplatz sichtbar, können aber noch nicht selbst eingeschult werden. Die Beschreibungen stammen von der Website; Credit-Angabe jeweils „Auf Anfrage“, sofern nicht anders angegeben.
+Diese Teammitglieder sind im Marktplatz sichtbar, können aber noch nicht selbst eingeschult werden. Die Beschreibungen stammen von der Website.
 
 #### Allgemeines / Admin
 
@@ -172,7 +166,7 @@ Fähigkeiten: Kontakt anlegen, Stand nachhalten, Gespräch vorbereiten, Gespräc
 
 **Nina News — News-Researcherin**
 „Ich recherchiere News und lege sie in der News-Übersicht ab.“
-Fähigkeiten: laufende News- und Themenrecherche nach Content-Pillars, Quellen prüfen und bewerten, Paper- und Artikelsuche. App: **News** (News-Übersicht, Details Kapitel 7.3). Übergabe an Sven und Theo. Richtwert laut Aufgabenliste: ca. 2 Credits pro Recherche (Preisseite: „Auf Anfrage“).
+Fähigkeiten: laufende News- und Themenrecherche nach Content-Pillars, Quellen prüfen und bewerten, Paper- und Artikelsuche. App: **News** (News-Übersicht, Details Kapitel 7.3). Übergabe an Sven und Theo.
 
 **Theo Texter — Blog- & Newsletter-Autor** *(früher „Bernd Blog“)*
 „Ich schreibe Blogartikel und Newsletter - direkt in den Redaktionsplan.“
@@ -180,17 +174,17 @@ Fähigkeiten:
 - Blogartikel, Website-Texte, Newsletter, Pressetexte, Texte für Printprodukte, Referenz- und Pitch-Texte.
 - Längere Formate mit Outline, Markensprache und SEO-Struktur.
 
-Abgrenzung: keine Social-Kurzposts (→ Sven), keine Bildbearbeitung (→ Penelope), keine alltäglichen E-Mails (→ Alina). App: **Redaktionsplan**. Richtwerte laut Aufgabenliste: Blogartikel ca. 8, Newsletter ca. 6, Website-Texte ca. 5, Printtexte ca. 5 Credits.
+Abgrenzung: keine Social-Kurzposts (→ Sven), keine Bildbearbeitung (→ Penelope), keine alltäglichen E-Mails (→ Alina). App: **Redaktionsplan**.
 
 #### Audiovisuelle Inhaltsproduktion
 
 **Viola Videopräsi — Videopräsentations-Produzentin**
 „Ich vertone deine Präsentation anhand der Sprechernotizen und exportiere sie als Video.“
-Reiner App-Workflow **ohne Chat**: Präsentation importieren → Sprechernotizen bearbeiten und vertonen → MP4 exportieren (Details Kapitel 7.3). App: **Videopräsentationen**. Richtwert: ca. 20 Credits pro Videominute.
+Reiner App-Workflow **ohne Chat**: Präsentation importieren → Sprechernotizen bearbeiten und vertonen → MP4 exportieren (Details Kapitel 7.3). App: **Videopräsentationen**.
 
 **Paula Podcast — Podcast-Produzentin**
 „Ich plane Episoden und schreibe Skripte und Shownotes.“
-Fähigkeiten: Episoden-Skript, Transkript, Titel und Teaser, Shownotes, Themenvorschläge; laut Website Produktion in deiner Stimme mittels Stimmklon. Richtwert: ca. 6 Credits pro Episoden-Skript.
+Fähigkeiten: Episoden-Skript, Transkript, Titel und Teaser, Shownotes, Themenvorschläge; laut Website Produktion in deiner Stimme mittels Stimmklon.
 
 #### Produktmanagement
 

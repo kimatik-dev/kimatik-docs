@@ -56,15 +56,15 @@ description: Chat, Apps, Tabellen, Galerie und die KI-Kennzeichnung in der App.
 - **Stoppen:** Eine laufende Antwort lässt sich abbrechen.
 - **Erneut senden:** Schlägt eine Antwort fehl, erscheint der Button **Erneut senden**.
 - **Eingabe-Sperre:** Während Hintergrundaufgaben laufen, ist das Eingabefeld gesperrt.
-- **Status-Pill im Kopf:** **{n} Credits übrig**, sobald die inkludierten Credits fast aufgebraucht sind.
+- **Status-Pill im Kopf:** bei knapper Nutzung **„{n}% übrig“** bzw. **„Nutzung fast aufgebraucht“**; bei Mehrverbrauch **Extra-Nutzung aktiv**.
 - **Kopieren:** Antworten werden formatiert kopiert, passend zum Einfügen in Outlook oder Teams („In Zwischenablage kopiert“).
 - **Bilder:** Bildansicht mit Vor/Zurück, Download und Schalter **KI-Kennzeichnung** (Kapitel 7.4).
 - **Weitergabe an Kolleg:innen:** Karte „Anfrage an {Name} weitergeben“ (Kapitel 2.3).
 - **Verbindungs-Hinweis:** „{Dienst} ist noch nicht verbunden.“ bzw. „Der Zugriff auf {Dienst} ist abgelaufen.“ mit **Verbinden** / **Erneut verbinden**.
-- **Nicht vorhanden:** Daumen-Bewertung pro Nachricht, Credit-Anzeige pro Nachricht, Gruppenchat mit mehreren Teammitgliedern.
+- **Nicht vorhanden:** Daumen-Bewertung pro Nachricht, Verbrauchsanzeige pro Nachricht, Gruppenchat mit mehreren Teammitgliedern.
 
 #### Modus „Expertin“ (nur Alina)
-Schalter im Eingabefeld. Banner: „Expertin: Höchste logische Präzision und tiefere Analysen für komplexe Aufgaben (~3x Credits)“. Im Hintergrund arbeitet ein leistungsstärkeres, vorkonfiguriertes Modell. Ein Modell kann man nicht selbst auswählen.
+Schalter im Eingabefeld. Banner: „Expertin: Höchste logische Präzision und tiefere Analysen für komplexe Aufgaben (höherer Verbrauch)“. Im Hintergrund arbeitet ein leistungsstärkeres, vorkonfiguriertes Modell. Ein Modell kann man nicht selbst auswählen.
 
 ### 7.3 Apps
 
@@ -210,7 +210,7 @@ Workflow in drei Schritten, **ohne Chat**:
    - **Alle Notizen optimieren** (KI).
    - Vertonung pro Folie (Status „In Warteschlange“ / „Wird vertont…“), Audio-Vorschau.
    - Die Stimme wird im Profil festgelegt (Feld für die Stimme; leer = Standardstimme).
-3. **Ergebnis:** MP4-Video zum Download (`viola-video.mp4`), optional in der Galerie ablegen. Die App zeigt die abgerechneten Credits an.
+3. **Ergebnis:** MP4-Video zum Download (`viola-video.mp4`), optional in der Galerie ablegen. Die App zeigt den abgerechneten Verbrauch an.
 
 ### 7.4 KI-Kennzeichnung (EU AI Act)
 
@@ -240,8 +240,8 @@ Workflow in drei Schritten, **ohne Chat**:
 
 | Pfad | Inhalt |
 | --- | --- |
-| `/abrechnung` | Abo, Credits, Stripe-Kundenportal (Kapitel 5.7) |
-| `/credits-aufladen` | Top-Up (nur mit Abo) |
+| `/abrechnung` | Abo, Nutzungskontingent, Stripe-Kundenportal (Kapitel 5.6) |
+| `/credits-aufladen` | leitet auf `/abrechnung` weiter |
 | `/einstellungen` | Profil, Verbindungen, Sicherheit, Gefahrenzone |
 | `/benachrichtigungen` | Platzhalter „In Kürze verfügbar“ |
 | `/onboarding/<ID>` | Einschulungs-Chat |

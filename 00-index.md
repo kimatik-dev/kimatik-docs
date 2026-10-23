@@ -16,7 +16,7 @@ description: Index der kimatik Plattform-Dokumentation, Stand und Schreibkonvent
 - **Kapitel 2 – Unsere digitalen Teammitglieder** — `02-unsere-digitalen-teammitglieder.md`
 - **Kapitel 3 – Customer Journey** — `03-customer-journey.md`
 - **Kapitel 4 – Authentifizierung & Konto** — `04-authentifizierung-und-konto.md`
-- **Kapitel 5 – Abo, Credits & Preise** — `05-abo-credits-und-preise.md`
+- **Kapitel 5 – Abo, Nutzungskontingent & Preise** — `05-abo-nutzungskontingent-und-preise.md`
 - **Kapitel 6 – Rabatte & Kampagnen** — `06-rabatte-und-kampagnen.md`
 - **Kapitel 7 – Funktionen im Detail** — `07-funktionen-im-detail.md`
 - **Kapitel 8 – Integrationen** — `08-integrationen.md`

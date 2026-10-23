@@ -13,7 +13,7 @@ Auf `kimatik.com` lernen Besucher:innen das Personalverleih-Konzept kennen. Wich
 
 - `/digitale-mitarbeitende` — Marktplatz der auf der Website gelisteten Teammitglieder mit Filter nach Bereich (Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros) und Status („Sofort verfügbar“ / „Auf Anfrage“). Sam Support ist in der App verfügbar, auf dieser Seite noch nicht gelistet.
 - `/digitale-mitarbeitende/sven` und `/digitale-mitarbeitende/ivana` — eigene Landingpages; andere Teammitglieder werden im Marktplatz-Profil gezeigt.
-- `/preise` (Abo, Credit-Rechner nach Tätigkeiten, „Was ist ein Credit?“), `/funktionen`, `/zusammenarbeit`, `/vergleich`, `/glossar`, `/faq`, `/sicherheit-datenschutz`, `/loesungen/…`.
+- `/preise` (Abo und Nutzungskontingent), `/funktionen`, `/zusammenarbeit`, `/vergleich`, `/glossar`, `/faq`, `/sicherheit-datenschutz`, `/loesungen/…`.
 - Demo-Termin mit Anna Kofler über Microsoft Bookings (Link auf der Website).
 
 ### 3.2 Schritt 2: Team zusammenstellen & registrieren
@@ -30,7 +30,7 @@ Nach dem Absenden kommt ein **6-stelliger Bestätigungscode** per E-Mail (gülti
 
 ### 3.4 Schritt 4: Abo abschließen
 
-Für Chat und Apps ist ein **aktives Abo** nötig — es gibt **keine Probe-Credits**. Ohne Abo führt die App zu `/checkout` („Ein Abo. Alle Teammitglieder.“). Pakete werden live aus Stripe geladen; Bezahlung über Stripe Checkout. Nach Erfolg: weiter in die Einschulung bzw. `/checkout-erfolg`.
+Für Chat und Apps ist ein **aktives Abo** nötig — es gibt **kein Gratis-Kontingent** zur Probe. Ohne Abo führt die App zu `/checkout` („Ein Abo. Alle Teammitglieder.“). Pakete **Starter**, **Growth** und **Scale** werden live aus Stripe geladen; Bezahlung über Stripe Checkout. Nach Erfolg: weiter in die Einschulung bzw. `/checkout-erfolg`.
 
 ### 3.5 Schritt 5: Einschulung
 
@@ -42,6 +42,6 @@ Im **Einschulungs-Chat** (`/onboarding/<Enrollment-ID>`) lernt das Teammitglied 
 - **Chats `/chats`** — alle Konversationen.
 - **Apps `/apps`** — Buchhaltung, Redaktionsplan, Galerie, News, Bescheide, Sicherheitsdatenblätter, Videopräsentationen.
 - **E-Mail-Weiterleitung** an `ivana@kimatik.com` bzw. `bernhard@kimatik.com`.
-- Credits und Abo unter **Abrechnung** (`/abrechnung`); nachkaufen unter `/credits-aufladen`.
+- Abo und Verbrauch unter **Abrechnung** (`/abrechnung`). Reicht das Kontingent nicht, läuft die Arbeit als Extra-Nutzung weiter oder du passt das Abo an.
 
 ---

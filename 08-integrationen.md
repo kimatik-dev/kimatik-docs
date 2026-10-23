@@ -38,7 +38,7 @@ Der Status wird als **Verbunden**, **Erneut verbinden nötig** oder **Nicht verb
 
 ### 8.6 Zahlungen (Stripe)
 
-Abos, Top-Ups, Rechnungen und Zahlungsmethoden laufen über Stripe (Checkout und Kundenportal).
+Abos, Rechnungen und Zahlungsmethoden laufen über Stripe (Checkout und Kundenportal).
 
 ### 8.7 E-Mail-Kommunikation (Loops)
 

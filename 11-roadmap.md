@@ -5,7 +5,7 @@ description: Geplante Funktionen, die noch nicht im produktiven Stand der App si
 
 ## Roadmap
 
-Funktionen, die noch nicht für alle Konten verfügbar sind. Stand: 16. Oktober 2026.
+Funktionen, die noch nicht für alle Konten verfügbar sind. Stand: 23. Oktober 2026.
 
 ### Unternehmenswissen & Gelerntes (Beta)
 
@@ -20,9 +20,5 @@ Nur für Beta-Tester sichtbar. In den Einstellungen gibt es dafür den Tab **Unt
 #### Gelerntes fürs Unternehmen
 
 Was die Teammitglieder kontoweit gelernt haben. Pro Profil zusätzlich „Was {Name} dazugelernt hat“.
-
-### Anmeldung und Abo (Entwicklungsstand)
-
-Noch nicht im produktiven Stand der App. Im Entwicklungsbranch vorbereitet: Anmeldung zusätzlich mit Microsoft und Google, Änderung der Konto-E-Mail, Jahresabo und Tarifwechsel direkt in der App.
 
 ---

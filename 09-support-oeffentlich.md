@@ -15,7 +15,7 @@ Die Fragen entsprechen der FAQ auf `kimatik.com/faq`.
 kimatik ist der erste Personalverleih für dein AI-Team: Fertige digitale Mitarbeitende mieten statt selbst bauen. Einsatzbereit in Minuten. Ein Abo, alle digitalen Mitarbeitenden.
 
 **„Was kostet kimatik?“**
-Abos starten ab 9 €/Monat (netto). Du wählst monatliche Credits. Alle digitalen Mitarbeitenden sind im Abo enthalten, ohne Zusatzkosten pro Teammitglied.
+Abos starten ab 9 €/Nutzer/Monat (netto, Jahresabrechnung). Starter, Growth und Scale unterscheiden sich im Nutzungskontingent – alle digitalen Mitarbeitenden und beliebig viele Nutzer sind jeweils enthalten.
 
 **„Wo werden meine Daten verarbeitet?“**
 Hosting und Verarbeitung erfolgen in der EU. kimatik ist in Österreich entwickelt und DSGVO-konform. Details in Kapitel 10.
@@ -41,7 +41,7 @@ Spam-Ordner prüfen. Nach 60 Sekunden über **Code erneut senden** einen neuen C
 E-Mail und Passwort prüfen oder über **Passwort vergessen?** zurücksetzen (Code per E-Mail, danach neues Passwort).
 
 **„Kann ich mich mit Google oder Microsoft einloggen?“**
-Nein, die Anmeldung läuft ausschließlich über E-Mail und Passwort.
+Ja. Unter `/login` stehen **Mit Google anmelden** und **Mit Microsoft anmelden** zur Verfügung. Alternativ weiterhin E-Mail und Passwort.
 
 **„Wie ändere ich mein Passwort?“**
 Einstellungen → **Sicherheit** (mindestens 8 Zeichen).
@@ -52,10 +52,10 @@ Einstellungen → **Gefahrenzone** → **Account löschen**, zur Bestätigung `D
 **„Wo finde ich Benachrichtigungen?“**
 Die Benachrichtigungsseite ist noch in Arbeit. Neue Antworten erkennst du an der Zahl bei **Chats** und im Browser-Tab.
 
-### 9.3 Abo & Credits
+### 9.3 Abo & Nutzungskontingent
 
-**„Gibt es eine Probezeit oder Gratis-Credits?“**
-Nein. Chat und Apps setzen ein Abo voraus (ab 9 €/Monat netto). Laut Website gilt eine **30 Tage Geld-zurück-Garantie**.
+**„Gibt es eine Probezeit oder Gratis-Kontingent?“**
+Nein. Chat und Apps setzen ein Abo voraus (ab 9 €/Nutzer/Monat netto bei Jahresabrechnung). Es gilt eine **30 Tage Geld-zurück-Garantie**.
 
 **„Warum lande ich immer beim Checkout?“**
 Ohne aktives Abo (oder nach Ablauf eines gekündigten Abos) leitet die App Chat und Apps zu `/checkout` weiter.
@@ -63,14 +63,14 @@ Ohne aktives Abo (oder nach Ablauf eines gekündigten Abos) leitet die App Chat 
 **„Sind die Preise netto?“**
 Ja, alle Preise sind netto zzgl. 20 % USt.
 
-**„Meine Credits sind aufgebraucht, was nun?“**
-Unter `/credits-aufladen` 1 bis 10 Top-Up-Pakete kaufen (nur mit Abo) oder das Abo unter **Abrechnung → Abo anpassen** vergrößern.
+**„Mein Nutzungskontingent ist aufgebraucht, was nun?“**
+Du kannst ohne Unterbrechung weiterarbeiten: Extra-Nutzung wird am Monatsende nutzungsbasiert abgerechnet. Oder du vergrößerst das Abo unter **Abrechnung → Abo anpassen**.
 
-**„In welcher Reihenfolge werden Credits verbraucht?“**
-Zuerst die monatlichen Abo-Credits, danach die Top-Up-Credits. Top-Up-Credits verfallen nicht.
+**„In welcher Reihenfolge wird verbraucht?“**
+Zuerst das monatliche Abo-Nutzungskontingent, danach vorhandenes Restguthaben aus früheren Aufladungen, danach Extra-Nutzung.
 
-**„Wie viele Credits kostet eine Aufgabe?“**
-Richtwerte stehen in Kapitel 5.2 und auf `kimatik.com/preise`. Der Modus Expertin bei Alina kostet etwa dreimal so viel.
+**„Wie stark belastet eine Aufgabe das Kontingent?“**
+Das hängt von Umfang und Komplexität ab. Details zum Modell stehen in Kapitel 5. Der Modus Expertin bei Alina verursacht höheren Verbrauch.
 
 **„Wo finde ich meine Rechnungen?“**
 Abrechnung → **Zahlung & Rechnungen verwalten** (Stripe-Kundenportal).
@@ -93,7 +93,7 @@ Nein, er heißt jetzt **Theo Texter**.
 Das Teammitglied ist noch nicht selbst einschulbar. Über **Anfragen** (App) oder das Kontaktformular meldest du Interesse an, und das kimatik-Team meldet sich.
 
 **„Was ist der Modus Expertin?“**
-Ein Schalter bei Alina für komplexe Analysen, mit höchster logischer Präzision. Er kostet etwa dreimal so viele Credits.
+Ein Schalter bei Alina für komplexe Analysen, mit höchster logischer Präzision und höherem Verbrauch.
 
 **„Kann ich mehrere Varianten eines Teammitglieds haben?“**
 Ja, über **Profile** (beliebig viele pro Teammitglied), jeweils mit eigenen Vorgaben und eigener Einschulung.
@@ -111,7 +111,7 @@ In der Einschulung lernt Sven Marke, Tonalität und Zielgruppe. Ein Post bleibt 
 LinkedIn, Instagram, Facebook, X und TikTok, jeweils im passenden Format. Auf der Website liegt der Schwerpunkt auf LinkedIn.
 
 **„Was kostet ein Social-Media-Post?“**
-Ein Post von Sven ca. 10 Credits, ein Bild von Penelope ca. 16 Credits.
+Posts und Bilder laufen über das monatliche Nutzungskontingent. Wähle das Paket, das zu deinem Volumen passt – Starter, Growth oder Scale.
 
 **„Kann ich Viola im Chat nutzen?“**
 Nein. Viola arbeitet nur in der App **Videopräsentationen**.
@@ -140,7 +140,7 @@ In der EU. kimatik ist in Österreich entwickelt und DSGVO-konform. Belege werde
 Auch Fotos und unklare Layouts werden ausgelesen. Unsichere Werte stehen in der Spalte **Hinweise**. Vor der Übernahme prüfst du den Beleg und gibst ihn frei.
 
 **„Was kostet eine verarbeitete Rechnung?“**
-Ca. 2 Credits. 90 Credits entsprechen etwa 45 Beleg-Verarbeitungen.
+Rechnungen laufen über das monatliche Nutzungskontingent. Wähle das Paket, das zu deinem Volumen passt – Starter, Growth oder Scale.
 
 ### 9.6 E-Mail & Integrationen
 

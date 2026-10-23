@@ -14,7 +14,7 @@ description: App-Pfade, Direktlinks und die IDs der Teammitglieder.
 | `/digitale-mitarbeitende/sven`, `/digitale-mitarbeitende/ivana` | Eigene Landingpages |
 | `/einschulen` | Team-Builder („Stelle dein Team in wenigen Minuten zusammen“) |
 | `/loesungen/<art>/<slug>` | Lösungen: Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros |
-| `/preise` | Abo, Pakete, Credit-Rechner, „Was ist ein Credit?“ |
+| `/preise` | Abo, Pakete, Nutzungskontingent |
 | `/funktionen`, `/zusammenarbeit`, `/vergleich` | Produkt |
 | `/glossar`, `/faq` | Wissen |
 | `/sicherheit-datenschutz` | Sicherheit & Datenschutz |
@@ -51,8 +51,8 @@ Einstieg in die App: `app.kimatik.com/registrieren?dma=<ID>` (optional mit `&pri
 | `/digitales-team` | Mein Team | nein |
 | `/digitales-team/<Enrollment-ID>` | Teammitglied: Profile, Einschulung, Vorgaben | nein |
 | `/onboarding/<Enrollment-ID>` | Einschulungs-Chat | nein |
-| `/abrechnung` | Abo & Credits | nein |
-| `/credits-aufladen` | Top-Up | ja (sonst → `/checkout`) |
+| `/abrechnung` | Abo & Nutzungskontingent | nein |
+| `/credits-aufladen` | → `/abrechnung` | — |
 | `/einstellungen` | Einstellungen (`?tab=profile/company/verbindungen/security/danger`) | nein |
 | `/benachrichtigungen` | Platzhalter | nein |
 | `/checkout`, `/checkout-erfolg` | Abo-Abschluss | nein |

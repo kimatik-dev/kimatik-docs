@@ -8,14 +8,14 @@ description: Anmeldung, Konto und die Einstellungen rund um das kimatik-Konto.
 ### 4.1 Anmeldung
 
 - Seite `/login` („Willkommen zurück“), Felder **E-Mail** und **Passwort**, Button **Anmelden**, Link **Passwort vergessen?**.
-- Anmeldung ausschließlich mit **E-Mail und Passwort**. Login über Google, Apple, Microsoft o. ä. gibt es nicht.
+- Zusätzlich **Mit Google anmelden** und **Mit Microsoft anmelden**.
 - Kein Einmalcode bei normalem Login oder neuem Gerät.
 
 ### 4.2 Registrierung
 
 - Über `/registrieren?dma=<ID>` (siehe Kapitel 3.2). Button **Konto erstellen**.
 - Felder: Vorname, Nachname, „Dein Unternehmen“, E-Mail, „Neues Passwort“ (mindestens **6 Zeichen**), Zustimmung zu AGB und AVV.
-- Probe-Credits bei Registrierung gibt es **nicht**.
+- Ein Gratis-Kontingent zur Probe gibt es **nicht**.
 
 ### 4.3 E-Mail-Bestätigung (Code)
 
@@ -39,7 +39,7 @@ description: Anmeldung, Konto und die Einstellungen rund um das kimatik-Konto.
 
 | Tab | Inhalt |
 | --- | --- |
-| **Profil** | Firmenname, Vorname, Nachname, Telefon; E-Mail nur lesbar |
+| **Profil** | Firmenname, Vorname, Nachname, Telefon, Profilbild; E-Mail ändern; verknüpfte Google- und Microsoft-Konten |
 | **Verbindungen** | Outlook und ClickUp verbinden/trennen (Kapitel 8.2) |
 | **Sicherheit** | Passwort ändern (mindestens **8 Zeichen**) |
 | **Gefahrenzone** | **Account löschen** |

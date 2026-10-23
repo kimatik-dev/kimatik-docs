@@ -10,7 +10,7 @@ description: Aktionscodes, Rabatte und Kampagnen im Checkout.
 ### 6.1 Wie Aktionen technisch funktionieren
 
 - **Aktionen in der App:** Ist eine Aktion aktiv, zeigt der Checkout den Rabatt in Prozent direkt an den Paketpreisen. Einen Code muss man dafür nicht kennen.
-- **Aktionscodes:** Für Abos gibt es auf der Stripe-Checkout-Seite ein Feld für Aktionscodes. Beim Top-Up-Kauf gibt es dieses Feld nicht.
+- **Aktionscodes:** Für Abos gibt es auf der Stripe-Checkout-Seite ein Feld für Aktionscodes.
 - Die App zeigt nie Code-Texte an.
 
 ### 6.2 Aktuelle Kampagnen
