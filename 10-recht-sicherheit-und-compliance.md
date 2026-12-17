@@ -1,6 +1,6 @@
 ---
 title: Recht, Sicherheit und Compliance
-description: Datenschutz, Sicherheit, Human-in-the-Loop und die KI-Kennzeichnung nach dem EU AI Act.
+description: Datenschutz, Sicherheit, Human-in-the-Loop und der KI-Hinweis nach dem EU AI Act.
 ---
 
 ## 10. Recht, Sicherheit & Compliance
@@ -13,7 +13,7 @@ description: Datenschutz, Sicherheit, Human-in-the-Loop und die KI-Kennzeichnung
 - Sitz & Büro Niederösterreich: Europaplatz 7, 3100 St. Pölten.
 - Büro Oberösterreich: Römerstraße 4, 4020 Linz.
 
-### 10.2 Rechtliche Dokumente (Website, Stand 04.09.2026)
+### 10.2 Rechtliche Dokumente (Website, AGB und AVV Stand 23.10.2026)
 
 | Dokument | Pfad |
 | --- | --- |
@@ -23,23 +23,27 @@ description: Datenschutz, Sicherheit, Human-in-the-Loop und die KI-Kennzeichnung
 | Impressum | `kimatik.com/impressum` |
 | Sicherheit & Datenschutz (Überblick) | `kimatik.com/sicherheit-datenschutz` |
 
-In der App führen `/agb` und `/impressum` zur Website, `/datenschutz` zum AVV. Bei der Registrierung werden AGB und AVV akzeptiert.
+In der App führen `/agb` und `/impressum` zur Website, `/datenschutz` zum AVV. Bei der Registrierung werden AGB und AVV akzeptiert. Auf der Website lässt sich bei AGB und AVV auch die vorherige Fassung (Stand 04.09.2026) aufrufen.
 
 ### 10.3 Wesentliche AGB-Punkte
 
 - **Zielgruppe:** Unternehmer im Sinne des § 1 UGB (B2B).
-- **Leistung:** Digitale Mitarbeitende auf Basis von KI-Modellen (LLMs), teils mit Automatisierungsplattformen. Zugriff auf Drittsysteme über API.
+- **Leistung:** Das „kimatik-System“ als Software-Lösung auf Basis von KI-Modellen, teils mit Automatisierungsplattformen. Zugriff auf Drittsysteme über technische Schnittstellen.
 - **Kein dezidiertes SLA.** Angestrebt ist eine Verfügbarkeit von **99 % im Jahresmittel**. Ausgenommen sind angekündigte Wartungsfenster und Störungen bei Drittanbietern.
 - **KI-Hinweis:** Ergebnisse können fehlerhaft sein („Halluzinationen“). Für die inhaltliche Richtigkeit wird keine Garantie übernommen.
-- **Human-in-the-Loop als Pflicht der Kund:innen:** Alle Ergebnisse müssen vor jeder Verwendung geprüft werden. Die Qualität des Briefings (Einschulung) liegt bei den Kund:innen.
+- **Keine Fachberatung:** Das kimatik-System ersetzt keine kaufmännische, steuerliche oder rechtliche Prüfung. Es gibt keine Geschäftsvorgänge final frei und löst keine Zahlungen oder rechtsverbindlichen Handlungen eigenständig aus.
+- **Human-in-the-Loop als Pflicht der Kund:innen:** Alle Ergebnisse müssen vor jeder Verwendung geprüft werden. Für die Qualität der Inputs und der inhaltlichen Konfiguration („Einschulung“, in der App vor allem über das Wissen) sind die Kund:innen verantwortlich.
 - **Rechte:** Arbeitsergebnisse gehen mit ihrer Entstehung auf die Kund:innen über. Die Rechte an Software und Plattform bleiben beim Anbieter.
-- **Preise:** Anpassungen werden vorab angekündigt und berechtigen zur Sonderkündigung. Bei Zahlungsverzug oder Missbrauch darf der Dienst ausgesetzt werden.
+- **Abo und Nutzungskontingent:** Das monatliche Kontingent steht allen Nutzern gemeinsam zur Verfügung und wird auch bei jährlicher Laufzeit monatlich zurückgesetzt; nicht genutzte Teile verfallen. Extra-Nutzung wird automatisch und monatlich im Nachhinein abgerechnet. Während der Periode hinzugefügte Nutzer werden sofort anteilig verrechnet. Der Einzug erfolgt über die hinterlegte Kreditkarte.
+- **Laufzeit:** monatlich oder jährlich mit automatischer Verlängerung; Kündigungen und Laufzeitwechsel wirken zum Ende der laufenden Periode, ohne anteilige Rückerstattung.
+- **Preise:** Anpassungen werden vorab angekündigt und berechtigen zur Sonderkündigung. Bei Zahlungsverzug oder Missbrauch darf der Zugang ausgesetzt werden.
+- **Änderungen der AGB:** werden mindestens 30 Tage vorher per E-Mail und/oder in der App angekündigt; ohne Widerspruch gelten sie als angenommen.
 - **Mängel:** innerhalb von 7 Werktagen schriftlich melden (E-Mail genügt).
 - **Recht und Gerichtsstand:** Es gilt österreichisches Recht (ohne UN-Kaufrecht). Gerichtsstand ist der Sitz des Anbieters.
 
 ### 10.4 Datenschutz & DSGVO
 
-- Verarbeitung auf Basis des **AVV nach Art. 28 DSGVO**. Für Daten, die digitale Mitarbeitende im Auftrag verarbeiten, ist kimatik Auftragsverarbeiter; die Kund:innen bleiben Verantwortliche.
+- Verarbeitung auf Basis des **AVV nach Art. 28 DSGVO**. Für Daten, die das kimatik-System im Auftrag verarbeitet, ist kimatik Auftragsverarbeiter; die Kund:innen bleiben Verantwortliche.
 - **Kein Training:** Weder kimatik noch die eingesetzten KI-Anbieter nutzen Eingaben oder Ergebnisse zum Modelltraining; das ist vertraglich ausgeschlossen.
 - **Keine unnötige Speicherung:** Anfragen werden zur Bearbeitung an die KI-Modelle weitergeleitet, dort aber nicht dauerhaft gespeichert.
 - **Datensparsamkeit:** Es wird nur verarbeitet, was die jeweilige Aufgabe erfordert.
@@ -59,12 +63,14 @@ In der App führen `/agb` und `/impressum` zur Website, `/datenschutz` zum AVV. 
 | Fehlerüberwachung | Sentry (EU-Hosting) | nur technische, pseudonymisierte Metadaten, keine Inhalte |
 | E-Mail-Versand | Loops (USA) | EU-Standardvertragsklauseln (Art. 46 DSGVO) |
 
+**Bildmodelle außerhalb der EU (freiwillig):** Standardmäßig erstellt das KI-Team Bilder nur mit Diensten, deren Server in der EU stehen. Admins können unter **Einstellungen → Unternehmen → Bilder** die Option **Stärkere Bildmodelle außerhalb der EU** aktivieren: „Bessere Fotos, Bearbeitungen und Logos. Deine Bildbeschreibungen und Vorlagen werden dafür auch auf Servern außerhalb der EU verarbeitet, zum Beispiel in den USA.“ Die Option ist standardmäßig aus.
+
 Über Änderungen an den Dienstleistern werden Kund:innen informiert. Widerspruch ist innerhalb von 14 Tagen möglich. Die rechtlich verbindliche Liste ist Anlage II des AVV (`kimatik.com/avv`). Weicht eine Kurzfassung davon ab, gilt der AVV.
 
 **Wo Daten liegen (Trust Center):** Hosting in den EU-Rechenzentren von Hetzner (Deutschland). Benutzer-, Lizenz- und Konfigurationsdaten in der EU (Supabase). KI-Anfragen innerhalb der EU („EU Residency“ / „EU in-region Routing“).
 
 **Anfrageweg (Trust Center):**
-1. Anfrage an ein digitales Teammitglied (Frage oder Dokument).
+1. Anfrage an das KI-Team (Frage oder Dokument).
 2. Aufbereitung auf der Plattform, gehostet in der EU, inklusive Konto- und Lizenzdaten.
 3. Weiterleitung an das passende KI-Modell. Eingesetzt werden Modelle der großen Anbieter (derzeit Gemini und Claude) auf EU-Servern.
 4. Die Antwort entsteht auf dem EU-Server. Der Anbieter speichert die Anfrage nicht dauerhaft und nutzt sie nicht fürs Training.
@@ -91,17 +97,19 @@ Entspricht dem Trust Center auf `kimatik.com/sicherheit-datenschutz`.
 
 ### 10.7 Human-in-the-Loop in der App
 
-- **Ivana:** Belege stehen zunächst auf **Entwurf** und werden erst über **Speichern & freigeben** übernommen.
+- **Freigaben im Chat:** Bevor das KI-Team etwas außerhalb von kimatik ändert (z. B. einen Kalendereintrag anlegt), fragt es im Chat nach deiner Bestätigung.
+- **Mails:** Das KI-Team bereitet Entwürfe vor. Gesendet wird nur, wenn du in der Karte oder im Mail-Fenster auf **Senden** klickst (Kapitel 7.4).
+- **Buchhaltung:** Belege stehen zunächst auf **Entwurf** und werden erst nach deiner Freigabe übernommen.
 - **Redaktionsplan:** Veröffentlichung nur durch die Nutzer:innen.
-- **Emil (auf Anfrage):** Kalenderänderungen und ClickUp-Aufgaben nur nach Bestätigung. E-Mails können nicht von Emil verschickt werden. 
-- **Stefan:** GHS-Symbole und Lagerklasse werden regelbasiert berechnet, nicht von der KI geschätzt.
+- **Sicherheitsdatenblätter:** GHS-Symbole und Lagerklasse werden regelbasiert berechnet, nicht von der KI geschätzt.
+- **Zugriff:** Admins legen fest, wer welche App nutzt; das KI-Team arbeitet in einer App nur für Personen mit Zugriff (Kapitel 4.6).
 
-### 10.8 EU AI Act: KI-Kennzeichnung
+### 10.8 EU AI Act: KI-Hinweis
 
-Generierte oder bearbeitete Bilder lassen sich pro Bild über den Schalter **KI-Kennzeichnung** sichtbar als KI-erzeugt markieren (Kapitel 7.4). Ob eine Kennzeichnung für die jeweilige Verwendung nötig ist, entscheiden die Kund:innen.
+Bilder, Grafiken und gestaltete Seiten lassen sich pro Datei über den Schalter **KI-Hinweis** sichtbar als KI-erzeugt markieren (Kapitel 7.5.7). Ob eine Kennzeichnung für die jeweilige Verwendung nötig ist, entscheiden die Kund:innen.
 
 ### 10.9 Konto- & Datenlöschung
 
-Einstellungen → **Gefahrenzone** → **Account löschen** (Bestätigung durch Eintippen von `DELETE`). Ein laufendes Abo vorher unter **Abrechnung → Abo kündigen** beenden.
+Ein Konto wird über den **Support** gelöscht (`office@kimatik.com`). Ein laufendes Abo vorher unter **Abrechnung → Abo kündigen** beenden. Nach Vertragsende werden personenbezogene Daten gelöscht, soweit keine gesetzliche Aufbewahrungspflicht besteht (10.4).
 
 ---

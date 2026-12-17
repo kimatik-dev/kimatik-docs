@@ -15,6 +15,6 @@ description: Aktionscodes, Rabatte und Kampagnen im Checkout.
 
 ### 6.2 Aktuelle Kampagnen
 
-Stand 30. September 2026 gibt es **keine dauerhaft aktive Standard-Aktion**. Die Website zeigt keine Rabatte. Dauerhaftes Leistungsversprechen der Website ist die **30 Tage Geld-zurück-Garantie** (Kapitel 5.8).
+Stand 30. September 2026 gibt es **keine dauerhaft aktive Standard-Aktion**. Die Website zeigt keine Rabatte. Dauerhaftes Leistungsversprechen der Website ist die **30 Tage Geld-zurück-Garantie** (Kapitel 5.7).
 
 ---

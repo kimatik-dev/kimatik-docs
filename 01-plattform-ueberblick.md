@@ -7,19 +7,24 @@ description: Was kimatik ist, für wen die Plattform gedacht ist und welchen Nut
 
 ### 1.1 Was ist kimatik?
 
-kimatik ist **der erste Personalverleih für digitale Mitarbeitende** („Dein Personalverleih für digitale Mitarbeitende“). Unternehmen holen sich spezialisierte digitale Teammitglieder ins Team, die wiederkehrende Aufgaben übernehmen — von Buchhaltung und Belegverarbeitung über Social-Media-Content und Bildproduktion bis zur Auswertung von Sicherheitsdatenblättern und Bescheiden. Alles auf einer Plattform, ohne Coding und ohne KI-Vorwissen.
+kimatik ist **der erste Personalverleih für digitale Mitarbeitende** („Dein Personalverleih für digitale Mitarbeitende“). Unternehmen bekommen ein **KI-Team mit sechs KI-Mitarbeitenden**, die gemeinsam wiederkehrende Aufgaben übernehmen — von Mails, Terminen und Recherche über Angebote, Marketing-Content und Bilder bis zu Rechnungen, HR-Themen und Bescheiden. Alles auf einer Plattform, ohne Coding und ohne KI-Vorwissen.
 
-Statt Technologie verkauft kimatik produktive digitale Mitarbeitende inklusive aller nötigen Werkzeuge („Apps“), Modelle und Integrationen — zentral verwaltet auf `app.kimatik.com`.
+Statt Technologie verkauft kimatik ein produktives KI-Team inklusive aller nötigen Werkzeuge („Apps“), Modelle und Integrationen — zentral verwaltet auf `app.kimatik.com`.
+
+**Das Prinzip in drei Sätzen:**
+- **Ein gemeinsamer Chat:** Du schreibst dein Anliegen in den Chat. Es antwortet automatisch das KI-Teammitglied, das dafür zuständig ist.
+- **Einmal briefen, alle wissen Bescheid:** Infos zu Unternehmen, Marken, Kund:innen und Personen liegen zentral im **Wissen**. Alle KI-Mitarbeitenden greifen darauf zu.
+- **Mit deinen Werkzeugen:** Das KI-Team arbeitet mit deinem Outlook-Postfach, erstellt und überarbeitet Dokumente, Präsentationen und Bilder und nutzt die Apps auf der Plattform.
 
 **Marketing-Leitsatz (Website):** kimatik ist der erste Personalverleih für dein AI-Team: Fertige digitale Mitarbeitende mieten statt selbst bauen. Einsatzbereit in Minuten. Ein Abo, alle digitalen Mitarbeitenden.
 
-**Früherer Name:** thynkAI. Die Umbenennung betrifft Marke, Domains (`thynkai.at` → `kimatik.com`) und E-Mail-Adressen (`@thynkai.at` → `@kimatik.com`); Produkt, Plattform, Konten und Daten sind unverändert.
+**Früherer Name:** thynkAI. Die Umbenennung betrifft Marke und Domains (`thynkai.at` → `kimatik.com`); Produkt, Plattform, Konten und Daten sind unverändert.
 
 **Betreiber:** dryven GmbH (Details siehe Kapitel 10). Geschäftsführung: Anna Kofler, Jörg Summer. „Entwickelt in Österreich.“
 
 ### 1.2 Mission & Vision
 
-Mission: EPUs und KMUs die Nutzung moderner KI so einfach wie möglich machen — Zugriff auf spezialisierte Agenten, die mit den eigenen Tools arbeiten, ohne technisches Verständnis. Die Einschulung läuft über einen Chat. So wird Technologie, die sonst großen Unternehmen mit eigenen IT-Teams vorbehalten ist, für jedes Unternehmen zugänglich.
+Mission: EPUs und KMUs die Nutzung moderner KI so einfach wie möglich machen — ein KI-Team, das mit den eigenen Tools und dem eigenen Wissen arbeitet, ohne technisches Verständnis. Der Einstieg läuft über ein kurzes Onboarding im Chat. So wird Technologie, die sonst großen Unternehmen mit eigenen IT-Teams vorbehalten ist, für jedes Unternehmen zugänglich.
 
 ### 1.3 Die Herausforderung unserer Kund:innen
 
@@ -28,44 +33,41 @@ Mission: EPUs und KMUs die Nutzung moderner KI so einfach wie möglich machen �
 - **Technisches Know-how erforderlich:** Echte Integration von KI verlangt Fachwissen, das im Alltag fehlt.
 - **Isolierte KI-Assistenten:** Klassische Chat-Tools arbeiten ohne Verbindung zu den eigenen Daten und Werkzeugen.
 - **Datenschutz-Risiko:** US-Consumer-Tools sind für Kundendaten und interne Informationen oft keine Option (DSGVO).
-- **Repetitive Aufgaben:** Rechnungen, Content, Recherche und Verwaltung binden Zeit, die im Kerngeschäft fehlt.
+- **Repetitive Aufgaben:** Rechnungen, Mails, Content, Recherche und Verwaltung binden Zeit, die im Kerngeschäft fehlt.
 - **Begrenzte personelle Ressourcen:** Krankenstände, Urlaube und Fluktuation kosten Kontinuität.
 
 ### 1.4 Der Nutzen von kimatik
 
-- **Sofort produktiv:** In einem Einschulungs-Chat lernt das Teammitglied dein Unternehmen kennen (z. B. liest Sven deine Website-URL für das Markenprofil ein) — danach arbeitet es direkt mit.
+- **Sofort produktiv:** Im Onboarding lernt das KI-Team dein Unternehmen kennen (u. a. aus eurer Website und öffentlichen Inhalten wie LinkedIn). Das Wissen ist danach schon befüllt.
+- **Nicht überlegen, wen du fragst:** Ein gemeinsamer Chat für alle; wer passt, antwortet. Mit **@Name** sprichst du jemanden direkt an.
+- **Zentrales Wissen:** Einmal briefen, alle wissen Bescheid. Mit **Bereichen** trennst du Wissen zu Marken, Unternehmen, Kund:innen oder Personen.
 - **Kein technisches Vorwissen nötig:** Kein Coding, keine Low-Code-Tools, keine Prompt-Kenntnisse.
 - **Immer aktuelle Technik:** Mehrere KI-Modelle, automatisch passend gewählt; wird ein Modell abgekündigt, stellt kimatik automatisch um.
-- **Zusammenarbeit im Team:** Teammitglieder arbeiten an gemeinsamen Apps (z. B. Redaktionsplan, Galerie) und geben Anfragen im Chat an passende Kolleg:innen weiter.
-- **Profile:** Beliebig viele Profile pro Teammitglied — z. B. für Projekte, Marken oder Teams — jeweils mit eigenen Vorgaben.
-- **Human-in-the-Loop:** Die Teammitglieder bereiten vor, du prüfst und gibst frei (z. B. Belegprüfung bei Ivana, Status im Redaktionsplan).
+- **Arbeiten mit deinen Werkzeugen:** Outlook verbinden, Mails vom KI-Team verfassen lassen und direkt aus kimatik senden; Dokumente, Präsentationen und Bilder in kimatik erstellen und gezielt mit **Mit KI bearbeiten** überarbeiten.
+- **Human-in-the-Loop:** Das KI-Team bereitet vor, du prüfst und gibst frei (z. B. Mails gehen erst nach deinem Klick auf **Senden** raus).
 - **DSGVO-konform:** Hosting und Verarbeitung in der EU, Auftragsverarbeitungsvertrag (AVV), keine Nutzung deiner Daten für KI-Training.
-- **Faires Modell:** Ein Abo, alle digitalen Mitarbeitenden, Nutzungskontingent inklusive, monatlich kündbar; laut Website 30 Tage Geld-zurück-Garantie.
+- **Faires Modell:** Ein Abo, das ganze KI-Team, beliebig viele Nutzer, Nutzungskontingent inklusive, monatlich kündbar; laut Website 30 Tage Geld-zurück-Garantie.
 
 ### 1.5 Zielgruppe
 
 - **Ein-Personen-Unternehmen (EPU) & Selbstständige:** skalieren ohne zusätzliches Personal, Verwaltungsaufgaben abgeben.
-- **Kleine und mittlere Unternehmen (KMU):** Entlastung in Buchhaltung, Marketing, Recherche und Verwaltung ohne langwierige Einstellungsprozesse.
-- **Admin & Buchhaltung:** Belegerfassung, Bankabgleich, Einnahmen-Ausgaben-Rechnung und UVA (Ivana).
-- **Marketing & Sales:** Content-Pipeline aus News, Posts, Bildern und Texten (Nina, Sven, Penelope, Theo) sowie Vertriebsunterstützung (Sandra, Emil – auf Anfrage).
-- **Produktmanagement:** Markt-, Nutzer- und Strategiearbeit (Anja, Mira, Petra, Pria, Orla – auf Anfrage).
-- **Ingenieurbüros:** Baudokumentation, Angebote, Ausschreibungen, Berechnungen (Berta, Bruno, Mara, Anton, Arne, Lena, Tanja – auf Anfrage) sowie Sicherheitsdatenblätter und Bescheide (Stefan, Bernhard).
+- **Kleine und mittlere Unternehmen (KMU):** Entlastung in Buchhaltung, Marketing, Vertrieb, HR, Recherche und Verwaltung ohne langwierige Einstellungsprozesse.
+- **Agenturen und Unternehmen mit mehreren Marken oder Firmen:** Wissen pro Marke, Kund:in oder Firma über Bereiche getrennt.
 
-Die Website gliedert das Angebot in vier **Lösungen**: Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros.
+Die Website gliedert das Angebot in **Lösungen** (u. a. Admin & Buchhaltung, Marketing & Sales, Produktmanagement, Ingenieurbüros).
 
 ### 1.6 Abgrenzung zu klassischen KI-Tools
 
-Chat-Lösungen wie ChatGPT sind Allzweck-Tools. Bei kimatik steht ein kuratiertes Team spezialisierter digitaler Mitarbeitender zur Verfügung, mit gemeinsamen Apps und Übergaben zwischen den Teammitgliedern.
+Chat-Lösungen wie ChatGPT sind Allzweck-Tools. Bei kimatik arbeitet ein fertiges KI-Team mit zentralem Unternehmenswissen, gemeinsamen Apps und deinen Werkzeugen (z. B. Outlook).
 
-Vergleich laut Website (`/vergleich`):
+Vergleich (angelehnt an die Website, `/vergleich`):
 
 | Kriterium | kimatik | ChatGPT |
 | --- | --- | --- |
 | Modelle | Mehrere Modelle, automatisch passend gewählt | Nur GPT |
-| Eigene Assistenten | Ab 9 €/Monat, beliebig viele Profile | Ab Plus-Tarif |
 | Modell-Updates | Automatisch aktualisiert, wenn ein Modell abgekündigt wird | Teilweise automatisch |
-| Assistenten | Fertige Mitarbeitende + eigene Assistenten mit Alina | Selbst formulieren |
-| Zusammenarbeit | Gemeinsame Werkzeuge & Übergaben zwischen Mitarbeitenden | Geteilter Workspace nur im Business-Tarif |
+| Assistenten | Fertiges KI-Team mit zentralem Wissen | Selbst formulieren |
+| Zusammenarbeit | Gemeinsamer Chat, gemeinsames Wissen und gemeinsame Apps für das ganze Team | Geteilter Workspace nur im Business-Tarif |
 | Datenschutz | DSGVO-konform, EU-Hosting | Selbst zu prüfen |
 | Preis | Ein Abo, Nutzungskontingent inklusive | Seat-basiert |
 
@@ -73,16 +75,17 @@ Leitsatz: **„Wir verkaufen nicht Technologie. Wir verleihen digitale Mitarbeit
 
 ### 1.7 Pitch-Sätze für Marketing & Vertrieb
 
-> „Wildwuchs an KI-Tools und keine Zeit, Schritt zu halten? Bei kimatik stellst du dir stattdessen ein digitales Team zusammen — wir kümmern uns um die Modelle und die Technik im Hintergrund.“
+> „Wildwuchs an KI-Tools und keine Zeit, Schritt zu halten? Bei kimatik bekommst du ein fertiges KI-Team — wir kümmern uns um die Modelle und die Technik im Hintergrund.“
 
-> „kimatik stellt dir digitale Mitarbeitende bereit, die sich ohne Technikkenntnisse per Chat einschulen lassen und gemeinsam an deinen Aufgaben arbeiten.“
+> „Schreib einfach in den Chat. Es meldet sich automatisch das KI-Teammitglied, das dafür zuständig ist — mit dem Wissen über dein Unternehmen.“
 
 > „Stell dir vor, du baust dein Team um digitale Teammitglieder herum auf — die nie krank werden, nie kündigen und 24/7 in gleichbleibender Qualität liefern.“
 
 ### 1.8 Kernbotschaften
 
 - „Der erste Personalverleih für digitale Mitarbeitende.“
-- „Ein Abo. Dein ganzes Team.“ / „Ein Abo. Alle Teammitglieder.“
+- „Ein Abo. Dein ganzes Team.“
+- „Einmal briefen, alle wissen Bescheid.“
 - „Kein Setup. Kein Coding. Kein KI-Vorwissen.“
 - „Wir verkaufen nicht Technologie. Wir verleihen digitale Mitarbeitende.“
 - „DSGVO-konform, Hosting in der EU, entwickelt in Österreich.“
@@ -90,15 +93,15 @@ Leitsatz: **„Wir verkaufen nicht Technologie. Wir verleihen digitale Mitarbeit
 
 ### 1.9 Use-Cases & Beispielgeschichten
 
-- **Ivana Invoice:** Rechnungen hochladen oder an `ivana@kimatik.com` weiterleiten → Prüfung und Freigabe → Bankbuchungen per CSV importieren und automatisch zuordnen → E/A-Rechnung und UVA → Export.
-- **Penelope Photo:** Portrait oder Produktbild aus Briefing → Bild freistellen, zuschneiden, mit Logo montieren → optional mit KI-Kennzeichnung herunterladen → Galerie.
-- **Sven Social Media:** Wochenplan vorschlagen → Aufhänger-Varianten → fertiger Post im Redaktionsplan → Freigabe über Status.
-- **Stefan Sicherheitsdatenblatt:** SDB hochladen oder per E-Mail senden → H-Sätze, GHS-Symbole und Lagerklasse (TRGS 510) in der Tabelle.
-- **Bernhard Bescheide:** Bescheid hochladen oder an `bernhard@kimatik.com` weiterleiten → Behörde, Geschäftszeichen, Datum und Auflagen in der Tabelle.
-- **Alina Allrounder:** „Fasse dieses PDF zusammen“ oder „Schreib diese Mail freundlicher“ — für komplexe Analysen im Modus **Expertin**.
+- **Mails:** „Beantworte die Anfrage von gestern im Office-Postfach.“ → Das KI-Team sucht die Mail, schreibt die Antwort mit der passenden Signatur → du überarbeitest einzelne Sätze mit **Freundlicher** oder **Kürzer** → **Senden**.
+- **Angebote:** „@Samuel Mach mir ein Angebot für Kunde X, wie immer mit unseren Konditionen.“ → Angebot als Word-Datei auf Basis eurer Vorlage aus dem Wissen.
+- **Marketing:** „Schreib einen LinkedIn-Post für Marke X und mach ein passendes Bild dazu.“ → Das Team nutzt Tonalität und Designsystem der Marke; das Bild wird mit **Mit KI bearbeiten** an einer Stelle angepasst → Post im Redaktionsplan.
+- **Buchhaltung:** Rechnungen hochladen oder per Mail schicken → Prüfung und Freigabe in der App **Buchhaltung** → Bankbuchungen per CSV zuordnen → E/A-Rechnung und UVA.
+- **Präsentationen:** „Mach aus diesem Konzept eine Präsentation für den Kundentermin.“ → Folien im eigenen Design, Download als PDF.
+- **Backoffice:** Bescheid hochladen → Behörde, Geschäftszeichen, Datum und Auflagen in der App **Bescheide**; Fristen im Blick.
 
 ### 1.10 Visuelles & Design
 
-Tonalität: Personalverleih, Du-Form, klar und ohne Buzzwords. Jedes Teammitglied hat Portrait, Vor- und „Nachname“ nach Funktion (z. B. Ivana Invoice) sowie eine Rolle.
+Tonalität: Personalverleih, Du-Form, klar und ohne Buzzwords. Jedes KI-Teammitglied hat ein Portrait, einen Vornamen und einen „Nachnamen“ nach Funktion (z. B. Flora Finanzen) sowie einen eigenen Steckbrief.
 
 ---

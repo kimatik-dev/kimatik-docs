@@ -13,6 +13,7 @@ description: Versionen dieser Dokumentation und was sich geändert hat.
 | 1.3 | Juli 2026 | LLM-Router ergänzt; Experte-Modus bei Oliver ergänzt |
 | 1.4 | Juli 2026 | Kapitel 1 an die Website angeglichen; „Head-Hunter“ entfernt; direkter Offboarding-Übergang; plattformtechnische Begriffe entfernt |
 | 1.5 | Juli 2026 | Redundanzen entfernt; Marketing-Kapitel in Kapitel 1 integriert; Kapitel umnummeriert |
+| **3.0** | **17. Dezember 2026** | Neues Produktmodell: ein KI-Team mit sechs Mitgliedern im gemeinsamen Chat, zentrales Wissen mit Bereichen, Outlook-Mail mit Signaturen, Editor für Dokumente und Bilder, angepinnte Apps, neue Einstellungen und Onboarding; Kapitel 7 in Unterseiten aufgeteilt; AGB und AVV Stand 23.10.2026. |
 | **2.2** | **23. Oktober 2026** | Neues Pricing: Starter, Growth und Scale mit Nutzungskontingent pro Nutzer; Extra-Nutzung statt Aufbrauchen-Stopp. SSO mit Google und Microsoft; Jahresabo und Tarifwechsel in der App; Aufladungs-Kauf eingestellt. |
 | **2.1** | **16. Oktober 2026** | Sam Support ist in der App sofort verfügbar. Emil kann mehrere Mails beantworten und in ClickUp nach Leads, Deals und Talks suchen. Eine fehlgeschlagene Chat-Antwort lässt sich erneut senden. |
 | **2.0** | **30. September 2026** | **Vollständiger Abgleich mit App-Code, Website-Code und kimatik.com:** |

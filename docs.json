@@ -1,7 +1,7 @@
 {
   "$schema": "https://context7.com/schema/docs7.json",
   "name": "kimatik",
-  "description": "Plattform-Dokumentation von kimatik: digitale Teammitglieder, Customer Journey, Abo und Nutzungskontingent, Funktionen, Integrationen sowie Recht und Compliance.",
+  "description": "Plattform-Dokumentation von kimatik: KI-Team, Customer Journey, Abo und Nutzungskontingent, Funktionen, Integrationen sowie Recht und Compliance.",
   "logo": {
     "light": "/logo/wordmark-black.png",
     "dark": "/logo/wordmark-white.png",
@@ -72,9 +72,20 @@
         ]
       },
       {
-        "group": "Produkt",
+        "group": "Funktionen",
         "pages": [
           "07-funktionen-im-detail",
+          "07-1-navigation-und-chat",
+          "07-2-team",
+          "07-3-wissen",
+          "07-4-mail",
+          "07-5-dokumente-und-bilder",
+          "07-6-apps"
+        ]
+      },
+      {
+        "group": "Produkt",
+        "pages": [
           "08-integrationen",
           "09-support-oeffentlich"
         ]

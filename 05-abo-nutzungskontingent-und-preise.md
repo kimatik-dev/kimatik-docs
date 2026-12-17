@@ -7,13 +7,12 @@ description: Nutzungskontingent, Abo-Pakete, Checkout, Extra-Nutzung und Kündig
 
 ### 5.1 Das Modell in einem Satz
 
-**Ein Abo. Dein ganzes Team.** Mit einem Abo erhältst du Zugriff auf alle digitalen Mitarbeitenden, beliebig viele Nutzer und ein gemeinsames **Nutzungskontingent** fürs ganze Team. Die Pakete **Starter**, **Growth** und **Scale** unterscheiden sich nur im Umfang dieses Kontingents.
+**Ein Abo. Dein ganzes Team.** Mit einem Abo erhältst du Zugriff auf das ganze KI-Team, beliebig viele Nutzer und ein gemeinsames **Nutzungskontingent** fürs ganze Unternehmen. Die Pakete **Starter**, **Growth** und **Scale** unterscheiden sich nur im Umfang dieses Kontingents.
 
 **Im Abo enthalten:**
-- Alle digitalen Mitarbeitenden und alle Funktionen
+- Das ganze KI-Team und alle Funktionen
 - Beliebig viele Nutzer
-- Beliebig viele Profile pro Teammitglied – z. B. für Projekte, Marken oder Teams
-- Eigene Assistenten erstellen mit Alina
+- Zentrales Wissen mit beliebig vielen Bereichen – z. B. für Marken, Unternehmen, Kund:innen oder Personen
 - Anmeldung zusätzlich mit Google und Microsoft (SSO)
 - Persönlicher Support aus Österreich
 - Monatlich oder jährlich abgerechnet, monatlich kündbar
@@ -24,14 +23,13 @@ Das **Nutzungskontingent** ist das monatliche Nutzungspaket deines Abos. Jede Au
 
 Das Kontingent gilt für den Workspace: alle Nutzer und alle Teammitglieder teilen sich einen Pool. Am Periodenende beginnt das monatliche Kontingent neu. Nicht verbrauchte Anteile aus dem Abo werden nicht ins nächste Monat übernommen.
 
-**Extra-Nutzung:** Ist das monatliche Kontingent aufgebraucht, könnt ihr ohne Unterbrechung weiterarbeiten. Zusätzlicher Verbrauch wird am Monatsende nutzungsbasiert abgerechnet. In der App erscheint dazu der Hinweis **Extra-Nutzung aktiv**.
+**Extra-Nutzung:** Ist das monatliche Kontingent aufgebraucht, könnt ihr ohne Unterbrechung weiterarbeiten. Zusätzlicher Verbrauch wird am Monatsende nutzungsbasiert abgerechnet, und zwar **mit 50 % Aufschlag auf den Satz deines Abos** („Auch wenn das monatliche Nutzungskontingent aufgebraucht ist, können alle Nutzer ohne Einschränkung weiterarbeiten. Extra-Nutzung wird mit 50 % Aufschlag auf den Satz deines Abos abgerechnet – du zahlst nur, was du wirklich brauchst.“). In der App erscheint dazu der Hinweis **Extra-Nutzung aktiv**.
+
+**Zusatzkontingent:** Ein individuell mit kimatik vereinbartes **Zusatzkontingent** vergrößert das inkludierte Kontingent. Extra-Nutzung entsteht dann erst, wenn beides aufgebraucht ist, und wird **ohne Aufschlag** zum Satz des Abos abgerechnet. In der Abrechnung erscheint es als eigene Zeile (z. B. „Zusatzkontingent … monatlich“); bei monatlicher Abrechnung zeigt der Abo-Preis den Hinweis **„inkl. Zusatzkontingent“**.
 
 **Restguthaben aus früheren Aufladungen:** Neue Aufladungen werden nicht mehr angeboten. Vorhandenes Restguthaben bleibt erhalten, verfällt nicht und wird genutzt, sobald das Abo-Kontingent aufgebraucht ist – noch vor der Extra-Nutzung.
 
 **Anzeige in der App:** Unter **Abrechnung** siehst du den Verbrauch als Anteil am inkludierten Kontingent. Im Chat-Kopf erscheint bei knapper Nutzung eine Pill wie **„{n}% übrig“** bzw. **„Nutzung fast aufgebraucht“**. Pro Nachricht wird kein Verbrauch angezeigt.
-
-**Modus Expertin (Alina):** Banner „Expertin: Höchste logische Präzision und tiefere Analysen für komplexe Aufgaben (höherer Verbrauch)“.
-
 ### 5.3 Abo-Pakete
 
 Die Pakete werden **live aus Stripe** geladen (App-Checkout und Abrechnung). Öffentlicher Katalog:
@@ -58,7 +56,7 @@ Die Pakete werden **live aus Stripe** geladen (App-Checkout und Abrechnung). Öf
 
 ### 5.5 Verbrauchsreihenfolge
 
-1. **Abo-Nutzungskontingent** der laufenden Periode
+1. **Abo-Nutzungskontingent** der laufenden Periode (inkl. Zusatzkontingent, falls vereinbart)
 2. **Restguthaben** aus früheren Aufladungen (falls vorhanden, verfällt nicht)
 3. **Extra-Nutzung** (Arbeit läuft weiter, Abrechnung am Periodenende)
 
@@ -77,9 +75,8 @@ Der frühere Pfad `/credits-aufladen` leitet auf `/abrechnung` weiter. Neue Aufl
 ### 5.7 Kündigung
 
 - Monatlich kündbar, keine Mindestlaufzeit; Kündigung über **Abo kündigen** zum Ende der laufenden Periode.
-- Nach der Kündigung zeigt die App: „Abo gekündigt. Dein digitales Team ist noch bis {Datum} einsatzbereit.“.
+- Nach der Kündigung zeigt die App: „Abo gekündigt. Dein KI-Team ist noch bis {Datum} einsatzbereit.“.
 - Nach Periodenende sind Chat und Apps gesperrt.
-- **Einzelne Teammitglieder** können Kund:innen in der App nicht selbst abmelden. Das erledigt das kimatik-Team auf Anfrage. Ein abgemeldetes Teammitglied kann später wieder eingeschult werden.
 - **Geld-zurück-Garantie:** 30 Tage („Wenn dich dein digitales Team nicht überzeugt, bekommst du dein Geld zurück.“). Abwicklung über den Support.
 
 ---

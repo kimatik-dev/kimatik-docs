@@ -1,39 +1,30 @@
 ---
 title: Integrationen
-description: E-Mail-Eingang, Verbindungen, KI-Modelle, Stripe und was nicht angebunden ist.
+description: Mail-Eingang, Outlook, KI-Modelle, Stripe und was nicht angebunden ist.
 ---
 
 ## 8. Integrationen
 
-### 8.1 E-Mail-Eingang
+### 8.1 Mail-Eingang
 
-| Teammitglied | Adresse |
-| --- | --- |
-| Ivana Invoice | `ivana@kimatik.com` |
-| Bernhard Bescheide | `bernhard@kimatik.com` |
-| Stefan Sicherheitsdatenblatt | `stefan@kimatik.com` |
+- Belege, zum Beispiel Rechnungen, lassen sich per Mail an dein KI-Team schicken; sie erscheinen danach in der passenden App.
+- Angenommen werden nur Mails von freigegebenen Absendern: „Mails an dein KI-Team, zum Beispiel Rechnungen, nehmen wir nur von diesen Adressen an. Die Liste gilt für alle KI-Mitarbeitenden.“
+- Die Liste pflegst du unter **Einstellungen → Profil → Absender**. Die E-Mail-Adresse des eigenen Kontos ist immer freigegeben.
+- Die Dokumente kommen als **Anhang**.
 
-- Nur Absender auf der Liste **Autorisierte Absender** werden verarbeitet („Nur E-Mails von diesen Adressen werden verarbeitet. Andere Absender erhalten eine automatische Ablehnungs-E-Mail.“).
-- Die E-Mail-Adresse des eigenen Kontos ist automatisch freigegeben.
-- Die Liste wird in der Einschulung angelegt und auf der Detailseite des Teammitglieds (Standard-Profil) gepflegt.
-- Die Dokumente kommen als **Anhang**; sie erscheinen danach in der jeweiligen App.
-- Die früheren Adressen `…@thynkai.at` werden weiterhin angenommen.
+### 8.2 Verbindungen: Outlook (Mail und Kalender)
 
-### 8.2 Verbindungen
+Unter **Einstellungen → Verbindungen** verbindest du **Outlook** (Microsoft 365). Damit liest das KI-Team Mails und Kalender, durchsucht deine Postfächer und bereitet Entwürfe vor; gesendet wird nur nach deinem Klick auf **Senden**. Details zu Postfächern, geteilten Postfächern, Signaturen und Termin-Regeln: Kapitel 7.4.
 
-Unter **Einstellungen → Verbindungen** lassen sich die folgenden Dienste verbinden:
-
-- **Outlook:** „Mails lesen, Entwürfe senden und den Kalender für Emil.“
-- **ClickUp:** „Aufgaben suchen und nach deiner Bestätigung anlegen.“
-
-Der Status wird als **Verbunden**, **Erneut verbinden nötig** oder **Nicht verbunden** angezeigt; mit **Trennen** hebst du eine Verbindung auf. Angemeldet wird im Anmeldefenster des jeweiligen Dienstes; kimatik sieht dein Passwort nicht. 
+Der Status wird als **Verbunden** bzw. **Abgelaufen** (dann **Erneut verbinden**) angezeigt; mit **Trennen** hebst du eine Verbindung auf. Angemeldet wird im Anmeldefenster von Microsoft; kimatik sieht dein Passwort nicht.
 
 ### 8.5 KI-Modelle & automatische Auswahl
 
-- kimatik wählt die KI-Modelle passend zur Aufgabe. Eine Modellauswahl gibt es für Kund:innen nicht; einzige Stellschraube ist der Modus **Expertin** bei Alina.
+- kimatik wählt die KI-Modelle passend zur Aufgabe. Eine Modellauswahl gibt es für Kund:innen nicht.
 - Eingesetzt werden laut Website Modelle der großen Anbieter, derzeit Google Gemini und Anthropic Claude, jeweils auf EU-Servern:
   - Gemini über Google Vertex AI in der EU.
   - Claude über OpenRouter mit Routing innerhalb der EU (AWS Bedrock bzw. Google Vertex AI).
+- **Bilder:** Standardmäßig nur mit Diensten, deren Server in der EU stehen. Admins können freiwillig **Stärkere Bildmodelle außerhalb der EU** aktivieren (Kapitel 4.6 und 10.5).
 - Wird ein Modell abgekündigt, stellt kimatik automatisch um.
 
 ### 8.6 Zahlungen (Stripe)
@@ -48,4 +39,7 @@ Systemmails und Produkt-/Marketing-Mails (z. B. Produkt-Updates) werden über Lo
 
 - **Microsoft Teams:** keine Anbindung. Kopierte Antworten sind aber so formatiert, dass sie sich in Teams und Outlook sauber einfügen lassen.
 - **Export-Profile für Buchhaltungsprogramme** (z. B. BMD, DATEV): keine. Verfügbar sind CSV, Excel, JSON und die Originaldateien.
-- **Login über Drittanbieter** (Google, Microsoft …): nicht vorhanden.
+
+Die Anmeldung mit Microsoft oder Google (Single Sign-On) ist dagegen verfügbar (Kapitel 4.1).
+
+---

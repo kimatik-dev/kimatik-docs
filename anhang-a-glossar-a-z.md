@@ -1,56 +1,68 @@
 ---
 title: Glossar A–Z
-description: Begriffe der kimatik-Plattform von Abo bis Unternehmenswissen.
+description: Begriffe der kimatik-Plattform von Abo bis Zusatzkontingent.
 ---
 
 ## A. Glossar A–Z
 
-- **Abo:** kimatik-Abonnement mit monatlichem Nutzungskontingent. Alle digitalen Mitarbeitenden und beliebig viele Nutzer sind enthalten. Monatlich oder jährlich abgerechnet, monatlich kündbar über Stripe.
-- **Alina Allrounder:** Allgemeine Assistentin, automatisch in jedem Konto; früher „Oliver Allrounder“.
-- **App:** Spezialisierte Oberfläche eines oder mehrerer Teammitglieder (z. B. Buchhaltung, Redaktionsplan). Gemeinsame Arbeitsfläche, an der mehrere Teammitglieder zusammenarbeiten.
-- **Auf Anfrage:** Website-Status für noch nicht selbst einschulbare Teammitglieder; in der App „Bald verfügbar“ mit dem Button **Anfragen**.
-- **Aufhänger (Hook):** Einstiegssatz eines Social-Media-Posts; Sven schlägt Varianten vor.
-- **Autorisierte Absender:** Freigegebene E-Mail-Absender für den E-Mail-Eingang (Ivana, Stefan, Bernhard). Auf der Website „Freigabeliste": nur Nachrichten von diesen Absendern werden verarbeitet, andere erhalten eine automatische Ablehnung.
+- **@Erwähnung (@Name):** Mit `@` und dem Namen sprichst du ein KI-Teammitglied im Chat direkt an, z. B. `@Samuel`.
+- **Abo:** kimatik-Abonnement mit monatlichem Nutzungskontingent. Das ganze KI-Team und beliebig viele Nutzer sind enthalten. Monatlich oder jährlich abgerechnet, monatlich kündbar über Stripe.
+- **Absender:** Liste der Adressen, von denen das KI-Team Mails (z. B. Rechnungen) annimmt; gepflegt unter Einstellungen → Profil. Die eigene Account-E-Mail ist immer freigegeben.
+- **Admin:** Rolle, die Abo, Zahlung und Rechnungen verwaltet, Nutzer einlädt und entfernt, Rollen ändert und Einstellungen für das Unternehmen festlegt.
+- **Alina Allrounder:** KI-Teammitglied für Mails, Termine und Recherche; begleitet das Onboarding und kümmert sich ums Wissen.
+- **Allgemein:** Wissen ohne Bereich; gilt für alle Bereiche.
+- **Angepinnte Apps:** Apps, die über das Pin-Symbol in der Seitenleiste und auf der Startseite erscheinen.
+- **App:** Spezialisierte Oberfläche für strukturierte Daten (z. B. Buchhaltung, Redaktionsplan), in der du und das KI-Team gemeinsam arbeiten.
+- **Aufhänger (Hook):** Einstiegssatz eines Social-Media-Posts.
 - **AVV:** Auftragsverarbeitungsvertrag nach Art. 28 DSGVO (`kimatik.com/avv`).
-- **Bald verfügbar:** App-Bezeichnung für „Auf Anfrage“.
-- **Beleg prüfen:** Prüfdialog bei Ivana (Original und Formular); Abschluss mit **Speichern & freigeben**.
-- **Beleg-Tabelle:** Strukturierte Übersicht der erfassten Rechnungen und Belege, sortierbar, filterbar und exportierbar (Website-Begriff für Ivanas Rechnungs-Tab).
-- **Briefing:** Informationen, die ein Teammitglied in der Einschulung bekommt (Marke, Tonalität, Zielgruppe …); später unter **Vorgaben anpassen** änderbar.
-- **Buchungen:** Bank-Tab in Ivanas Buchhaltung (CSV-Import, Zuordnung, Importhistorie).
+- **Beleg-Tabelle:** Strukturierte Übersicht der erfassten Rechnungen und Belege, sortierbar, filterbar und exportierbar (Website-Begriff für den Rechnungs-Tab der Buchhaltung).
+- **Ben Backoffice:** KI-Teammitglied für Bescheide, Briefe und Fristen.
+- **Bereich:** Zuordnung von Wissen zu einer Marke, einem Unternehmen, einem Kunden oder einer Person. Das KI-Team holt sich den passenden Bereich automatisch und fragt im Zweifel nach; die Farbe vergibt kimatik.
+- **Buchungen:** Bank-Tab der Buchhaltung (CSV-Import, Zuordnung, Importhistorie).
+- **Designsystem:** Farben, Schriften, Logos und Bauteile einer Marke im Wissen; Grundlage für Seiten und Präsentationen im Stil der Marke.
 - **Differenzgrund:** Begründung für Betragsabweichungen beim Zuordnen einer Buchung (z. B. Skonto, Mahngebühren).
-- **Digitale Mitarbeitende / Teammitglieder (DMA):** Spezialisierte KI-Assistenten mit fester Rolle. Auf der Website: sie arbeiten wie Teammitglieder, nicht wie ein einzelnes Chat-Fenster.
-- **Dokumentenablage:** Website-Begriff für die zentrale Ablage von Dokumenten wie Sicherheitsdatenblättern oder Bescheiden, die Teammitglieder auslesen und strukturieren.
+- **Digitale Mitarbeitende:** Website-Begriff für die KI-Mitarbeitenden.
 - **DSGVO-konform:** Hosting und Verarbeitung in der EU, mit Auftragsverarbeitungsvertrag (AVV).
-- **E/A-Rechnung:** Einnahmen-Ausgaben-Rechnung in Ivanas Buchhaltung.
-- **Einschulung:** Hinzufügen eines Teammitglieds und anschließender Einschulungs-Chat (früher „Onboarding“ bzw. „Rekrutieren“).
+- **E/A-Rechnung:** Einnahmen-Ausgaben-Rechnung in der Buchhaltung.
 - **Enterprise:** Individuelles Paket auf Anfrage – Kontingent, Funktionen und Support nach Vereinbarung.
-- **Expertin:** Umschaltbarer Modus bei Alina für komplexe Aufgaben mit höherem Verbrauch. Auf der Website „Experte“.
-- **Extra-Nutzung:** Wenn das monatliche Kontingent aufgebraucht ist, könnt ihr ohne Unterbrechung weiterarbeiten. Zusätzlicher Verbrauch wird am Monatsende nutzungsbasiert abgerechnet.
-- **Freigabe:** Explizite Bestätigung, bevor ein Ergebnis veröffentlicht oder weiterverarbeitet wird. Nichts geht ohne diese Freigabe raus.
-- **Galerie / Mediengalerie:** Zentrale Ablage für Bilder und Videos (Penelope, Viola), auf der Website mit Posts im Redaktionsplan verknüpft.
-- **Gefahrenzone:** Einstellungs-Tab zum Löschen des Kontos.
+- **Extra-Nutzung:** Verbrauch über das monatliche Kontingent hinaus. Die Arbeit läuft ohne Unterbrechung weiter; abgerechnet wird am Monatsende mit 50 % Aufschlag auf den Satz des Abos (mit Zusatzkontingent ohne Aufschlag).
+- **Flora Finanzen:** KI-Teammitglied für Rechnungen, Zahlen und Excel.
+- **Freigabe:** Explizite Bestätigung, bevor ein Ergebnis gesendet, veröffentlicht oder außerhalb von kimatik geändert wird.
+- **Galerie:** Zentrale Ablage für Bilder, Videos und Dokumente.
 - **Geld-zurück-Garantie:** Laut Website 30 Tage.
+- **Geteiltes Postfach:** Outlook-Postfach, auf das mehrere Personen Zugriff haben (z. B. `office@`), in kimatik zusätzlich verbindbar.
 - **Growth:** Mittleres Abo-Paket mit 3-fachem Nutzungskontingent.
-- **Hinweise:** Tabellenspalte mit Warnungen (Duplikat, unsichere Werte, Prüfbedarf); lässt sich ausblenden.
+- **Harald HR:** KI-Teammitglied für Stellen, Onboarding und Urlaub.
+- **Hinweise:** Tabellenspalte mit Warnungen (Duplikat, unsichere Werte, Prüfbedarf).
 - **Human-in-the-Loop:** Die KI bereitet vor, der Mensch prüft und gibt frei. In den AGB als Pflicht der Kund:innen verankert.
 - **Importhistorie:** Liste früherer Bank-CSV-Importe mit Download.
-- **KI-Kennzeichnung:** Schalter zum sichtbaren Markieren von Bildern als KI-generiert (EU AI Act).
+- **KI-Hinweis:** Schalter zum sichtbaren Markieren von Bildern, Grafiken und gestalteten Seiten als KI-erzeugt (EU AI Act).
+- **KI-Team / KI-Mitarbeitende:** Die sechs digitalen Teammitglieder in der App: Alina, Samuel, Mira, Flora, Harald und Ben. Alle sind in jedem Chat dabei.
 - **kimatik:** Der erste Personalverleih für dein AI-Team: fertige digitale Mitarbeitende mieten statt selbst bauen. Einsatzbereit in Minuten. Ein Abo, alle digitalen Mitarbeitenden.
-- **LGK (Lagerklasse):** Lagerklasse nach TRGS 510, die Stefan automatisch ableitet.
-- **News / News-Übersicht:** App von Nina mit recherchierten Artikeln, Quellen und Kurzfassungen als Grundlage für Posts, Artikel und Newsletter.
-- **Nutzungskontingent:** Monatliches Nutzungspaket im Abo. Starter, Growth und Scale unterscheiden sich nur im Umfang – alle digitalen Mitarbeitenden und beliebig viele Nutzer sind jeweils enthalten.
+- **LGK (Lagerklasse):** Lagerklasse nach TRGS 510, in der App Sicherheitsdatenblätter automatisch abgeleitet.
+- **Mira Marketing:** KI-Teammitglied für Social Media, Texte und Bilder.
+- **Mit KI bearbeiten:** Modus im Editor: eine Stelle in Dokument oder Bild anklicken bzw. markieren und sagen, was sich ändern soll.
+- **Mitglied:** Rolle, die im Unternehmensabo mitarbeitet; Abrechnung und Teamverwaltung bleiben bei den Admins.
+- **News:** App mit recherchierten Artikeln, Quellen und Kurzfassungen.
+- **Nutzungskontingent:** Monatliches Nutzungspaket im Abo. Starter, Growth und Scale unterscheiden sich nur im Umfang.
+- **Onboarding:** Kennenlernen mit Alina nach der Registrierung (Unternehmen, ca. 5 Minuten) bzw. nach einer Einladung (Teammitglied, ca. 2 Minuten).
 - **Personalverleih:** Geschäftsmodell von kimatik: digitale Mitarbeitende per Abo statt Einzellizenzen.
-- **Profil:** Variante eines Teammitglieds mit eigenen Vorgaben, eigener Farbe und eigener Einschulung; beliebig viele pro Teammitglied.
-- **Redaktionsplan:** Gemeinsame App für Posts und Texte (Sven, Theo) mit den Status Entwurf, Geplant und Veröffentlicht.
-- **Restguthaben:** Verbleibende Nutzung aus früheren Aufladungen. Verfällt nicht und wird nach dem Abo-Kontingent, vor der Extra-Nutzung verbraucht. Neue Aufladungen werden nicht mehr angeboten.
+- **Redaktionsplan:** App für Posts und Texte mit den Status Entwurf, Geplant und Veröffentlicht.
+- **Restguthaben:** Verbleibende Nutzung aus früheren Aufladungen. Verfällt nicht und wird nach dem Abo-Kontingent, vor der Extra-Nutzung verbraucht.
+- **Samuel Sales:** KI-Teammitglied für Angebote, Kunden und CRM.
 - **Scale:** Größtes öffentliches Abo-Paket mit 10-fachem Nutzungskontingent.
-- **SSO:** Anmeldung mit Google oder Microsoft zusätzlich zu E-Mail und Passwort.
+- **Schnellbefehl:** Vorgefertigte Anweisung im Editor: Kürzer, Freundlicher, Förmlicher, Korrigieren, Englisch.
+- **Signatur:** Mail-Signatur, die das KI-Team unter Mails setzt; passend zum Bereich oder als Standard pro Postfach bzw. Absenderadresse.
+- **SSO:** Anmeldung mit Microsoft oder Google zusätzlich zu E-Mail und Passwort.
 - **Starter:** Einstiegspaket mit Basis-Nutzungskontingent.
-- **Team-Übergabe / Weitergabe:** Übergabe einer Anfrage an ein anderes Teammitglied per Karte im Chat (neuer Chat).
+- **Termin-Regeln:** Persönliche Regeln, nach denen das KI-Team Termine in deinem Kalender plant.
 - **thynkAI:** Früherer Markenname von kimatik.
-- **Unternehmenswissen:** Beta-Funktion für Firmendokumente, die die Teammitglieder im Chat durchsuchen. Details in `11-roadmap.md`.
-- **UVA:** Umsatzsteuervoranmeldung in Ivanas Buchhaltung (Soll/Ist, monatlich, quartalsweise oder jährlich).
-- **Verbindungen:** Einstellungs-Tab für Outlook und ClickUp.
-- **Vorgaben:** Die in der Einschulung gesammelten Einstellungen eines Profils.
+- **Über mich:** Bereich im Wissen mit Infos zu deiner Person; standardmäßig privat, einzelne Inhalte lassen sich für das Team freigeben.
+- **UVA:** Umsatzsteuervoranmeldung in der Buchhaltung (Soll/Ist, monatlich, quartalsweise oder jährlich).
+- **Verbindungen:** Einstellungs-Tab für Outlook-Postfächer, Signaturen und Termin-Regeln.
+- **Versionen:** Verlauf früherer Stände von Dokumenten, Bildern, Mails und Wissen, mit „Wiederherstellen“.
+- **Wissen:** Zentrales Gedächtnis des KI-Teams mit Dateien, Websites, Texten und Designsystemen.
+- **Word-Vorlage:** DOCX- oder DOTX-Datei im Wissen, die das KI-Team für Dokumente im eigenen Design befüllt.
+- **Zusatzkontingent:** Individuell vereinbarte Erweiterung des inkludierten Kontingents; Extra-Nutzung wird dann ohne Aufschlag abgerechnet.
 
 ---
